@@ -32,8 +32,8 @@
   },
   "homepage": "https://github.com/peter-evans/create-pull-request",
   "dependencies": {
-    "@actions/core": "^1.11.1",
-    "@actions/exec": "^1.1.1",
+    "@actions/core": "^2.0.3",
+    "@actions/exec": "^2.0.0",
     "@octokit/core": "^6.1.6",
     "@octokit/plugin-paginate-rest": "^11.6.0",
     "@octokit/plugin-rest-endpoint-methods": "^13.5.0",
@@ -42,6 +42,11 @@
     "@octokit/request-error": "^6.1.8",
     "node-fetch-native": "^1.6.7",
     "p-limit": "^6.2.0"
+  },
+  "overrides": {
+    "glob": "14.0.9",
+    "@typescript-eslint/typescript-estree": { "minimatch": "11.0.13" },
+    "test-exclude": { "minimatch": "11.0.13" }
   },
   "devDependencies": {
     "@types/jest": "^30.0.0",

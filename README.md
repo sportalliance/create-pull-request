@@ -19,6 +19,8 @@ Create Pull Request action will:
 
 ## Documentation
 
+See the [changelog](CHANGELOG.md) for security fixes in the Sport Alliance fork.
+
 - [Concepts, guidelines and advanced usage](docs/concepts-guidelines.md)
 - [Examples](docs/examples.md)
 - [Updating between versions](docs/updating.md)
